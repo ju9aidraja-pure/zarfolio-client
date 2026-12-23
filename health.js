@@ -647,7 +647,9 @@ const pillarPts = p => (p.score ?? 0) * p.weight / 100;
 // Health score as a sunburst: slice width = how much the pillar counts, how far it reaches = its score (grey = points not earned). Colour follows the score: gain / warning / loss tokens of the active theme.
 const HS = { RI: 66, RO: 134, GAP: 2.4, C: 170 };
 const hsPol = (r, deg) => { const t = (deg - 90) * Math.PI / 180; return [HS.C + r * Math.cos(t), HS.C + r * Math.sin(t)]; };
-const hsPath = (ra, rb, s, e) => { const [x0, y0] = hsPol(rb, s), [x1, y1] = hsPol(rb, e), [x2, y2] = hsPol(ra, e), [x3, y3] = hsPol(ra, s), lg = e - s > 180 ? 1 : 0; return `M${x0.toFixed(2)},${y0.toFixed(2)}A${rb},${rb} 0 ${lg} 1 ${x1.toFixed(2)},${y1.toFixed(2)}L${x2.toFixed(2)},${y2.toFixed(2)}A${ra},${ra} 0 ${lg} 0 ${x3.toFixed(2)},${y3.toFixed(2)}Z`; };
+const hsPath = (ra, rb, s, e) => { // a non-finite arg (e.g. a dataset attribute re-parsed mid-animation) must never reach the d attribute below: the browser logs it to console on every frame instead of just dropping the slice
+  if (!Number.isFinite(ra)) ra = HS.RI; if (!Number.isFinite(rb)) rb = ra; if (!Number.isFinite(s)) s = 0; if (!Number.isFinite(e)) e = s;
+  const [x0, y0] = hsPol(rb, s), [x1, y1] = hsPol(rb, e), [x2, y2] = hsPol(ra, e), [x3, y3] = hsPol(ra, s), lg = e - s > 180 ? 1 : 0; return `M${x0.toFixed(2)},${y0.toFixed(2)}A${rb},${rb} 0 ${lg} 1 ${x1.toFixed(2)},${y1.toFixed(2)}L${x2.toFixed(2)},${y2.toFixed(2)}A${ra},${ra} 0 ${lg} 0 ${x3.toFixed(2)},${y3.toFixed(2)}Z`; };
 const HS_SHORT = { div: 'Diversif.', risk: 'Risk', perf: 'Perform.', qual: 'Quality', inc: 'Income', liq: 'Liquidity', cash: 'Cash' };
 function healthDonut(rep) {
   const ps = rep.pillars, seen = !!anSeen[seenKey(rep)]; let a0 = 0, defs = '', segs = '', labs = '';
