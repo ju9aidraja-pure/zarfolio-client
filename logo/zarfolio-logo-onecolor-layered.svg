@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <title>Zarfolio logo one colour</title>
+  <g id="layer-background" inkscape:groupmode="layer" inkscape:label="Background (hidden, white)" style="display:none">
+    <rect width="1000" height="1000" fill="#ffffff"/>
+  </g>
+  <g id="layer-petals" inkscape:groupmode="layer" inkscape:label="Petals">
+    <path id="petal-risk" d="M725.19 432.01L918.46 373.66A437.11 437.11 0 0 1 643.75 912.8L577.36 722.14A235.23 235.23 0 0 0 725.19 432.01Z" fill="#000000"/>
+    <path id="petal-holdings-quality" d="M306.84 634.25L141.06 749.47A437.11 437.11 0 0 1 141.06 250.53L306.84 365.75A235.23 235.23 0 0 0 306.84 634.25Z" fill="#000000"/>
+    <path id="petal-income" d="M312.63 357.78L155.25 238.32A432.82 432.82 0 0 1 238.32 155.25L357.78 312.63A235.23 235.23 0 0 0 312.63 357.78Z" fill="#000000"/>
+    <path id="petal-liquidity" d="M365.75 306.84L245.63 134.01A445.7 445.7 0 0 1 353.42 79.09L422.64 277.86A235.23 235.23 0 0 0 365.75 306.84Z" fill="#000000"/>
+    <path id="petal-cash-buffer" d="M432.01 274.81L373.66 81.54A437.11 437.11 0 0 1 490.85 62.98L495.07 264.82A235.23 235.23 0 0 0 432.01 274.81Z" fill="#000000"/>
+  </g>
+  <g id="layer-accent" inkscape:groupmode="layer" inkscape:label="Accent petals (same colour)">
+    <path id="petal-diversification" d="M504.93 264.82L507.85 125.25A374.83 374.83 0 0 1 853.98 376.73L722.14 422.64A235.23 235.23 0 0 0 504.93 264.82Z" fill="#000000"/>
+    <path id="petal-performance" d="M567.99 725.19L608.96 860.89A376.98 376.98 0 0 1 199.73 727.92L312.63 642.22A235.23 235.23 0 0 0 567.99 725.19Z" fill="#000000"/>
+  </g>
+  <g id="layer-z" inkscape:groupmode="layer" inkscape:label="Z monogram">
+    <path id="z" d="M317 347H706L410 675H727" transform="translate(500 500) scale(0.5899099999999999) translate(-522 -511)" fill="none" stroke="#000000" stroke-width="80" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

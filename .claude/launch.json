@@ -1,0 +1,21 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "psx-tracker",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "serve.js"
+      ],
+      "port": 8765
+    },
+    {
+      "name": "zarfolio-native",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "native/run-web.js"
+      ],
+      "port": 8090
+    }
+  ]
+}

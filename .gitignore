@@ -1,0 +1,29 @@
+# Secrets
+access-code.txt
+
+# Personal portfolio data / exports (not source code)
+_test-restore-temp*.json
+zarfolio-PSX-All-Trades.json
+zarfolio-asad-akd.json
+
+# Large regenerable data caches and build output
+psx-data/
+deploy/
+
+# Build artifacts
+*.apk
+
+# Scratch/debug files
+scratch_*.html
+
+# Dependencies and native build output (regenerable; some have their own repo/lockfile)
+node_modules/
+mobile/android/.gradle/
+mobile/android/build/
+mobile/android/app/build/
+mobile/android/capacitor-cordova-android-plugins/build/
+mobile/www/
+native/zarfolio-app/.expo/
+
+# native/zarfolio-app is its own separate git repository
+native/zarfolio-app/

@@ -1,0 +1,186 @@
+/* Phone layout: shared fixes for the remaining pages (analytics, cash ledger, zakat, import, forms). Loaded last. */
+html.mob .modal{z-index:100}
+html.mob .tabs{display:flex;gap:8px;overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none;margin:12px -16px;padding:0 16px}
+html.mob .tabs::-webkit-scrollbar,html.mob .pill::-webkit-scrollbar{display:none}
+html.mob .tabs a{flex:none;min-height:38px;display:inline-flex;align-items:center;border-radius:999px;padding:0 16px;font-weight:650}
+html.mob .pill{display:flex;gap:6px;overflow-x:auto;flex-wrap:nowrap!important;scrollbar-width:none}html.mob .pill button{flex:none;min-height:38px}
+html.mob a.sub{display:inline-block;padding:8px 0;font-size:calc(15px * var(--fs,1));font-weight:650}
+html.mob .big{font-size:calc(30px * var(--fs,1));font-weight:800}
+html.mob .row.wrap{gap:10px}
+
+/* cash ledger */
+.m-pfsw{margin:4px -16px 12px;padding:0 16px}.m-pfsw a{flex:none;height:34px;padding:0 14px;border-radius:999px;font-size:calc(13px * var(--fs,1));font-weight:650;border:1px solid var(--line);color:var(--mut);display:inline-flex;align-items:center}.m-pfsw a.on{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+.m-qas2{grid-template-columns:1fr 1fr;margin:14px -4px 12px}
+.m-ledtabs{margin:14px -16px 12px;padding:0 16px}.m-ledtabs button{flex:none}
+.m-ledfoot{margin:10px 4px}
+.m-led .m-end b{font-size:calc(15px * var(--fs,1))}
+
+/* analytics */
+html.mob .healthcard{flex-direction:column!important;align-items:stretch!important;gap:14px}
+html.mob .healthcard .ringbox{align-self:center}
+html.mob .pdots{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px}
+html.mob .hkpis{display:grid!important;grid-template-columns:1fr 1fr;gap:12px}
+html.mob .grid.maingrid2{grid-template-columns:1fr}
+html.mob #anBody .card{padding:16px}
+html.mob .scroll table{font-size:calc(13px * var(--fs,1))}
+
+/* zakat, import and other forms */
+html.mob .card input,html.mob .card select{margin-bottom:12px}
+html.mob button.sm,html.mob .btn.sm{min-height:40px;padding:0 14px;font-size:calc(13px * var(--fs,1))}
+html.mob .grid.g3,html.mob .grid.g2,html.mob .grid.kpis{grid-template-columns:1fr 1fr}
+html.mob .card.row,html.mob a.card.row{padding:14px}
+html.mob .impdrop,html.mob .dropzone{padding:28px 16px}
+html.mob .pager{display:none}
+
+/* ===== audit fixes: contrast, text size, tap targets, zakat overflow ===== */
+/* light theme: darker up/down colours so small coloured text and tinted pills reach 4.5:1 */
+html.mob[data-theme=light]:not([data-skin]){--up:#087a52;--dn:#c0222e}
+html.mob[data-theme=dark]:not([data-skin]){--dn:#ff8a95}
+.m-sell{background:var(--dn)!important;color:#fff!important}
+html.mob[data-theme=light] .m-star{color:#b45309}
+.m-pager button:disabled{opacity:1;color:var(--mut);border-style:dashed;background:transparent}
+/* text never below 12px on a phone */
+html.mob small,html.mob .badge,html.mob .sev,html.mob th,html.mob .m-quote,html.mob .zkin small,html.mob .lbl small{font-size:calc(12px * var(--fs,1))!important}
+html.mob .xd{font-size:calc(10px * var(--fs,1))}
+html.mob .av i{font-size:calc(12px * var(--fs,1))}
+html.mob .lbl{font-size:calc(13px * var(--fs,1))}
+html.mob .tabbar a{font-size:calc(11px * var(--fs,1))}
+html.mob .m-stats small{font-size:calc(12px * var(--fs,1))!important}
+/* tap targets: 40px or more */
+html.mob .brand{min-height:44px;display:inline-flex;align-items:center}
+.m-segs button,.m-pfsw a,html.mob .pbtn{min-height:40px;height:40px}
+.m-ranges button{height:40px}
+.m-sec a,.m-cancel,.m-back,.m-link{display:inline-flex;align-items:center;min-height:40px;padding:0 6px;margin:-8px -6px}
+.m-sec{align-items:center}
+html.mob .m-actbar button{min-height:48px}
+html.mob input[type=checkbox],html.mob input[type=radio]{width:22px;height:22px;min-height:0;margin:0 8px 0 0;accent-color:var(--up)}
+/* zakat: nothing may be wider than the screen */
+html.mob .zkgrid{grid-template-columns:minmax(0,1fr)!important}
+html.mob .zkgrid>*,html.mob .zkin{min-width:0;max-width:100%}
+html.mob .zkin .pill,html.mob .zkin .zkopts{flex-wrap:wrap!important;overflow:visible}
+html.mob .zkin .pill button{white-space:normal;text-align:left;height:auto;padding:8px 14px}
+html.mob .zkin input[type=number]{width:100%}
+html[data-theme=dark]{color-scheme:dark}
+:root[data-theme=dark] .seg button.on[data-t=BUY]{color:#04140d}
+.m-hscroll{scroll-padding-left:16px}
+html.mob .m-home .grid.g2{grid-template-columns:1fr}html.mob .m-home .grid.g2>.card{margin:0}
+html.mob .m-top+.m-seg{margin:2px 0 12px;overflow-x:auto;scrollbar-width:none}html.mob .m-top+.m-seg::-webkit-scrollbar{display:none}html.mob .m-top+.m-seg button{flex:1 0 auto;padding:0 12px;font-size:calc(13px * var(--fs,1))}
+html.mob .pfperf,html.mob .sbcard{margin:12px 0 0}html.mob .m-tabbody{margin-top:12px}html.mob .m-top+.m-seg button{padding:0 8px;font-size:calc(13px * var(--fs,1))}
+
+html.mob .m-top+.m-seg{background:transparent;border-bottom:1px solid var(--line);border-radius:0;padding:0;gap:0;margin:0 0 12px}
+html.mob .m-top+.m-seg button{flex:1 0 auto;height:42px;border-radius:0;background:transparent!important;box-shadow:none!important;color:var(--mut);padding:0 14px;font-size:calc(14px * var(--fs,1));position:relative;white-space:nowrap}
+html.mob .m-top+.m-seg button.on{color:var(--tx)}html.mob .m-top+.m-seg button.on::after{content:"";position:absolute;left:8px;right:8px;bottom:-1px;height:2px;background:var(--tx);border-radius:2px}
+
+/* readable sizes on phones */
+html.mob .pprange button{height:22px;padding:0 6px;font-size:calc(11px * var(--fs,1))}
+html.mob svg.chart2 .ax,html.mob .barsvg .ax{font-size:calc(11px * var(--fs,1))}
+html.mob .xd{font-size:calc(11px * var(--fs,1));line-height:16px}
+html.mob .pfinit,html.mob .m-ico{font-size:calc(12px * var(--fs,1))}
+html.mob .card>.pill:has(button:nth-child(8)){justify-content:space-between;gap:0;overflow:visible}html.mob .card>.pill:has(button:nth-child(8)) button{flex:1 1 0;min-width:0;padding:0 2px;font-size:calc(12px * var(--fs,1))}
+
+/* holdings rows on the phone (three columns) */
+html.mob .mh-list{display:flex;flex-direction:column;margin:0 -16px}
+html.mob .mh{display:grid;grid-template-columns:27% 23% 50%;align-items:center;padding:14px 16px;border-bottom:1px solid var(--line);color:var(--tx);text-decoration:none;gap:0}
+html.mob .mh small{display:block;font-size:calc(10px * var(--fs,1));letter-spacing:.03em;color:var(--mut);text-transform:uppercase;line-height:1.3;margin-top:7px}
+html.mob .mh span,html.mob .mh b{font-variant-numeric:tabular-nums}
+html.mob .mh1 .mhsym{display:block;font-size:calc(18px * var(--fs,1));font-weight:700;color:#9be7df;margin-bottom:4px;letter-spacing:.01em}
+html.mob .mh1 small{margin-top:10px}.mh1 span,html.mob .mh1 span{font-size:calc(15px * var(--fs,1));font-weight:600}
+html.mob .mh2 small:first-child{margin-top:0}html.mob .mh2 span{display:block;font-size:calc(13px * var(--fs,1));font-weight:500}
+html.mob .mh3 small:first-child{margin-top:0}
+html.mob .mhmv{display:block;font-size:calc(18px * var(--fs,1));font-weight:700;color:#6fd8e6;margin:2px 0 6px}html.mob .mhmv i{font-style:normal;font-size:calc(12px * var(--fs,1));font-weight:600;margin-right:3px;color:#5ec8d8}
+html.mob .mhpl{display:grid;grid-template-columns:1fr 1fr;gap:0 6px}
+html.mob .mhp b{display:block;font-size:calc(14px * var(--fs,1));font-weight:600;margin-top:2px}html.mob .mhp span{display:block;font-size:calc(13px * var(--fs,1));font-weight:600;margin-top:2px;white-space:nowrap}html.mob .mhp i{font-style:normal;font-size:calc(11px * var(--fs,1))}
+html.mob .mhp.up b,html.mob .mhp.up span{color:var(--up)}html.mob .mhp.dn b,html.mob .mhp.dn span{color:var(--dn)}
+html[data-theme=light].mob .mh1 .mhsym{color:#0f766e}html[data-theme=light].mob .mhmv{color:#0e7490}html[data-theme=light].mob .mhmv i{color:#0e7490}
+html.mob .mh{padding:11px 16px}
+html.mob .mh *{line-height:1.12}
+html.mob .mh small{font-size:calc(10px * var(--fs,1));margin-top:5px}
+html.mob .mh2 span{font-size:calc(14px * var(--fs,1));font-weight:500}
+html.mob .mh1 .mhsym{font-size:calc(20px * var(--fs,1));margin-bottom:3px}html.mob .mh1 small{margin-top:8px}html.mob .mh1 span{font-size:calc(16px * var(--fs,1))}
+html.mob .mhmv{font-size:calc(20px * var(--fs,1));margin:3px 0 6px}html.mob .mhmv i{font-size:calc(13px * var(--fs,1))}
+html.mob .mhp b{font-size:calc(15px * var(--fs,1));margin-top:3px}html.mob .mhp span{font-size:calc(14px * var(--fs,1));margin-top:3px}
+/* holdings rows: edge to edge, columns in the reference proportions, text scales with the screen width */
+html.mob .mh-list{margin:0 -16px;width:auto}
+html.mob .mh{grid-template-columns:27% 23% 50%;padding:12px 4.2vw;align-items:center;column-gap:0}
+html.mob .mh1{padding-right:2px}html.mob .mh2{padding-right:2px}
+html.mob .mh small{font-size:clamp(9.5px,2.55vw,11px);margin-top:1.3vw}
+html.mob .mh1 .mhsym{font-size:clamp(19px,5.6vw,25px)}html.mob .mh1 span{font-size:clamp(16px,4.5vw,20px)}
+html.mob .mh2 span{font-size:clamp(14px,3.9vw,17px)}
+html.mob .mhmv{font-size:clamp(20px,5.6vw,25px)}html.mob .mhmv i{font-size:clamp(12px,3.3vw,15px)}
+html.mob .mhp b{font-size:clamp(14.5px,4vw,18px)}html.mob .mhp span{font-size:clamp(13.5px,3.7vw,17px)}
+html.mob .mhpl{column-gap:3vw}
+
+/* phone type scale: page title 24/700 · screen name 22/700 · hero number 34–46/700 · section title 18/700 · stat value 16/700 · label 12-13/500 */
+html.mob .m-title{font-size:calc(24px * var(--fs,1));font-weight:700}
+html.mob .m-sub2{font-size:calc(22px * var(--fs,1));font-weight:700}
+html.mob .m-sec h2{font-size:calc(18px * var(--fs,1));font-weight:700}
+html.mob .hn-i{font-size:clamp(34px,10.6vw,46px);font-weight:700;letter-spacing:-.02em}
+html.mob .hn-d{font-weight:600}html.mob .hn-c{font-weight:600}
+html.mob .m-herolbl{font-size:calc(13px * var(--fs,1));font-weight:500}
+html.mob .m-stats b{font-weight:700}html.mob .m-stats small{font-weight:500}
+html.mob .m-delta{font-weight:600}
+html.mob .pftabs a,html.mob .m-top+.m-seg button{font-weight:600}
+html.mob .acard>.row>b,html.mob .mvcard .row>b,html.mob .thcard>b{font-size:calc(16px * var(--fs,1));font-weight:700}
+html.mob .pptot{font-size:calc(22px * var(--fs,1))}
+.m-wlsc{display:flex;align-items:center;justify-content:space-between;padding:6px 0 2px}
+.m-wlsc{padding:6px 14px 2px!important}
+html.mob .m-tabbody .grid.g3{grid-template-columns:1fr 1fr}html.mob .m-tabbody .grid.g3>:nth-child(3){grid-column:1/-1}html.mob .m-tabbody .lbl[style*="margin:14px"]{padding:0 4px}
+
+/* phone: the Add button is a floating button and its list opens as a bottom sheet holding every action */
+.addback{display:none}
+html.mob .addmenu{position:static;display:block}
+html.mob #addBtn{position:fixed;right:16px;bottom:calc(76px + env(safe-area-inset-bottom));z-index:35;height:52px;padding:0 24px;border-radius:26px;font-size:calc(15px * var(--fs,1));font-weight:700;background:var(--up);color:#04140d;box-shadow:0 8px 24px #0006}
+:root[data-theme=light] html.mob #addBtn,html.mob[data-theme=light] #addBtn{background:var(--ac);color:#fff}
+html.mob .addback:not([hidden]){display:block;position:fixed;inset:0;background:#0007;z-index:55}
+html.mob .ampanel{position:fixed;left:0;right:0;top:auto;bottom:0;z-index:60;min-width:0;max-height:80vh;overflow:auto;border-radius:20px 20px 0 0;padding:10px 12px calc(22px + env(safe-area-inset-bottom));border:0;box-shadow:0 -12px 40px #0006}
+html.mob .ampanel::before{content:"";display:block;width:40px;height:4px;border-radius:2px;background:var(--line);margin:2px auto 10px}
+html.mob .ampanel[hidden]{display:none}html.mob .amitem{padding:13px 12px!important}html.mob .amtx b{font-size:calc(15px * var(--fs,1))}html.mob .amtx small{font-size:calc(13px * var(--fs,1))}html.mob .amic{width:40px;height:40px}
+/* phone holdings list: a step smaller */
+html.mob .mh{padding:10px 4.2vw}
+html.mob .mh small{font-size:clamp(8.5px,2.3vw,10px);margin-top:.9vw}
+html.mob .mh1 .mhsym{font-size:clamp(16px,4.7vw,20px);margin-bottom:2px}
+html.mob .mh1 span{font-size:clamp(13.5px,3.7vw,16px)}
+html.mob .mh2 span{font-size:clamp(12px,3.3vw,14px)}
+html.mob .mhp b{font-size:clamp(12.5px,3.4vw,15px);margin-top:2px}html.mob .mhp span{font-size:clamp(11.5px,3.1vw,13.5px);margin-top:2px}html.mob .mhp i{font-size:calc(10px * var(--fs,1))}
+html.mob .mhmv{font-size:clamp(16px,4.6vw,19px);margin:2px 0 4px}html.mob .mhmv i{font-size:clamp(10.5px,2.9vw,12px)}
+
+
+/* phone: text is a little smaller everywhere; every font size in the stylesheets is multiplied by --fs */
+html.mob{--fs:.92}
+
+
+/* phone: the big headline numbers on cards were too large */
+html.mob .hn-i{font-size:clamp(26px,8.4vw,34px);font-weight:750}
+html.mob .hn-c{font-size:calc(14px * var(--fs,1))}html.mob .hn-d{font-size:calc(15px * var(--fs,1))}
+html.mob .m-px{font-size:calc(28px * var(--fs,1))}
+html.mob .mt-v,html.mob .anp-s{font-size:calc(20px * var(--fs,1))}
+html.mob .anverdict{font-size:calc(18px * var(--fs,1))}
+
+/* phone holdings rows: smaller text, same top line for cost and market value, room between ticker and price, drag handle */
+html.mob .mh{position:relative;align-items:start;padding-right:4.2vw;transition:padding-right .18s}
+html.mob .mh .hgrip{position:absolute;right:1px;top:50%;transform:translateY(-50%)}
+html.mob .mh small{font-size:clamp(8px,2.1vw,9.5px)}
+html.mob .mh1 .mhsym{font-size:clamp(15px,4.3vw,18px);margin-bottom:9px}
+html.mob .mh1 small{margin-top:0}
+html.mob .mh1 span{font-size:clamp(12.5px,3.4vw,15px)}
+html.mob .mh2 span{font-size:clamp(11px,3vw,13px)}
+html.mob .mhp b{font-size:clamp(11.5px,3.1vw,13.5px)}
+html.mob .mhp span{font-size:clamp(10.5px,2.8vw,12px)}
+html.mob .mhp i{font-size:9px}
+html.mob .mhmv{font-size:clamp(14px,4vw,17px);margin:2px 0 5px}
+html.mob .mhmv i{font-size:clamp(10px,2.6vw,11.5px)}
+
+/* phone: the drag handle only shows while Reorder is on; the rows then give up a little width for it */
+html.mob .mh .hgrip{display:none!important}
+html.mob .mh-list.reorder .mh{padding-right:calc(4.2vw + 26px)}
+html.mob .mh-list.reorder .mh .hgrip{display:flex!important}
+.mh-bar{display:flex;justify-content:flex-end;margin:2px 0 6px}
+.mh-rbtn{height:26px;padding:0 10px;border-radius:7px;border:1px solid var(--line);background:transparent;color:var(--mut);font-size:calc(11px * var(--fs,1));font-weight:600}
+.mh-rbtn.on{background:var(--tx);border-color:var(--tx);color:var(--bg)}
+
+/* phone holdings rows: use the full width (less side padding, narrower ticker column) */
+html.mob .mh{padding-left:10px;padding-right:10px;grid-template-columns:23% 25% 52%}
+html.mob .mh-list.reorder .mh{padding-right:36px}
+html.mob .mh-list{margin:0 -16px 0 -16px}
+html.mob .hn-i{font-size:calc(28.3px * var(--fs,1))!important}
+html.mob .m-home .pptot{font-size:calc(17.5px * var(--fs,1))!important}

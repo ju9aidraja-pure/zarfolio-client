@@ -1,0 +1,4 @@
+cd "C:\Users\Junaid\Desktop\Stocks Portfolio"
+node serve.js
+
+http://localhost:8765/?desktop=1

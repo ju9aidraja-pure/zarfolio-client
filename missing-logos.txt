@@ -1,0 +1,198 @@
+Tickers without a logo (193 of 745 listed stocks)
+Format: TICKER | company name
+Logos are saved in psx-data/logos as TICKER.png (or .jpg, .webp, .svg). Add a file with the ticker as its name and it appears everywhere.
+Suffixed tickers ("ABSON NC"), rights issues ("PRLR1") and ex-dividend marks reuse the logo of the main company when it has one, so only the ones below still need a file.
+
+786R | 786 Investment (Right)
+ABSON NC | Abson Industries Limited
+ADOS | Ados Pakistan Limited
+ADTM | Adil Textile Mills Limited
+AEL | AEL Textile Limited
+AKDCL | AKD Capital Limited
+AKZO | Akzo Nobel Pakistan Limited
+ALQT | Al-Qadir Textile Mills Limited
+AMSL NC | Al-Mal Securities & Services Limited
+ANNT NC | Annoor Textile Mills Limited
+AQTM | Al-Qaim Textile Mills Limited
+ARM | Allied Rental Modaraba
+ASRL | Associated Services Limited
+AWWAL | Awwal Modaraba
+AYTM | Ayesha Textile Mills Limited
+AYZT | Ayaz Textile Mills Limited
+AZMT NC | Azmat Textile Mills Limited
+AZTM | Al-Azhar Textile Mills Limited
+BCML | Babri Cotton Mills Limited
+BEEM | Beema-Pakistan Company Limited
+BELA NC | Bela Automotives Limited
+BIIC NC | Business & Industrial Insurance Company
+BILF | Bilal Fibres Limited
+BIPLS | BIPL Securities Limited
+BPBL | Balochistan Particle Board Limited
+BROT | Brothers Textile Mills Limited
+BRR | B.R.R. Guardian Modaraba
+BYCO | Byco Petroleum Pakistan Limited
+CASH | Calcorp Limited
+CECL | Climax Engineering Company Limited
+CLOUD | Chakwal Spinning Mills Limited
+COST | (Colony) Sarhad Textile Mills Limited
+COTT |
+CPAL | Capital Assets Leasing Corporation
+CSM | Cresent Standard Modaraba
+CWSM | Chakwal Spinning Mills Limited
+CYAN | Cyan Limited
+DATM | Data Textiles Limited
+DAWH | Dawood Hercules Corporation Limited
+DCM | Dawood Capital Management Limited
+DHPL | DH Partners Limited
+DKL | Drekkar Kingsway Limited
+DMIL | D.M. Industries Limited
+DMTX | D.M. Textile Mills Limited
+DOLCPS | Descon Oxychem Limited (12%Non-Voting Pref)
+DOMF | Dominion Stock Fund Limited
+DSML | Dar-es-Salaam Textile Mills Limited
+EFGH | EFG Hermes Pakistan Limited
+EFOODS | Engro Foods Limited
+EFULR | EFU Life Assurance Limited Right
+ENGL NC | English Leasing Limited
+ENGRO | Engro Corporation Limited
+EWLA | East West Life Assurance Company Limited
+EXTR | Extraction (Pakistan) Limited
+FCONM | First Constellation Modaraba
+FDIBL | First Dawood Investment Bank Limited
+FDMF | First Dawood Mutual Fund
+FFBL | Fauji Fertilizer Bin Qasim Limited
+FFLNV |
+FIM NC | First Investec Modaraba
+FUDLM | First UDL Modaraba
+GAIL | Ghani Automobile Industries Limited
+GAILR1 |
+GASF | Golden Arrow Selected Stocks
+GCILB | Ghani Chemical Industries Limited (B)
+GCWLPRS | Ghani Chemworld Limited(PRS)
+GCWLR | Ghani Chemworld Limited Right
+GEMBLUEX | Blue-Ex Limited (GEM)
+GEMSPNL | Supernet Limited
+GEMUNSL | Universal Network Systems Limited(GEM)
+GENP | Genertech Pakistan Limited
+GHNL | Ghandhara Nissan Limited
+GLAT | Glamour Textile Mills Limited
+GLOT NC | Globe Textile Mills Limited
+GLPL | Gillette Pakistan Limited
+GOEM | Globe Textile Mills (OE) Limited
+GSKCH | GlaxoSmithKline Consumer Healthcare
+GTECH | G3 Technologies Limited
+GTECHBR | G3 Technologies Ltd.CLASS B
+HACC | Hashimi Can Company Limited
+HAJT NC | Hajra Textile Mills Limited
+HAL | Habib-ADM Limited
+HCL | Hallmark Company Limited
+HKKT NC | Hakkim Textile Mills Limited
+HMICL | Hallmark Insurance Company Limited
+HMM | Habib Metro Mod
+HSM | Husein Sugar Mills Limited
+HSMCPS | Husein Sugar(Pref)
+HSMPSR | Husein Sugar(R)
+HSMR1 |
+ICCT | ICC Textiles Limited
+ICI | ICI Pakistan Limited
+IDSM | Ideal Spinning Mills Limited
+IFSL | Invest & Finance Securities Limited
+IGIBL | IGI Investment Bank Limited
+IGIIL | IGI Insurance Limited
+ILTM | Island Textile Mills Limited
+IMSL | Imperial Sugar Limited
+INL |
+INMF NC | Investec Mutual Fund Limited
+ISHT | Ishtiaq Textile Mills Limited
+ISTM | Ishaq Textile Mills Limited
+ITSL | Investec Securities Limited
+JOPP | Johnson & Phillips (Pakistan) Limited
+JOVC | Javed Omer Vohra & Company Limited
+JPGL | Japan Power Generation Limited
+KACM | Karim Cotton Mills Limited
+KAKL NC | Kaiser Arts & Krafts Limited
+KASBM | KASB Modaraba
+KHSM | Khurshid Spinning Mills Limited
+LINDE | Linde Pakistan Limited
+LIVENR | Liven Pharma Limited(Right)
+LMSM | Landmark Spinning Industries Limited
+LPCL | Lafarge Pakistan Cement Limited
+LSECLR | LSE Capital Limited.(Right)
+LSEPL | LSE Proptech Limited
+LSEVLR | LSE Ventures Limited(RIGHT)
+MCBAH | MCB-Arif Habib Savings and Invest
+MDTM | Mehr Dastgir Textile Mills Limited
+META | MetaTech Trading Limited
+MODAM | Modaraba Al-Mali
+MODAMR1 | MODARABA AL-MALI (R)
+MOHE NC | Mohib Exports Limited
+MOIL | Morafco Industries Limited
+MOON | Moonlite (Pak) Limited
+MTIL | Mian Textile Industries Limited
+MUKT | Mukhtar Textile Mills Limited
+MZSM | Mirza Sugar Mills Limited
+NAFL NC | National Fibres Limited
+NIB | NIB Bank Limited
+NNAR | Naya Nazimabad Apartment REIT
+NORS | Noor Silk Mills Limited
+NPSM | N. P. Spinning Mills Limited
+NSRM | The National Silk & Rayon Mills Limited
+OLSM | Olympia Spinning and Weaving Mills Limited
+ORIXM | Orix Modaraba
+PAKCEM | Pakcem Limited
+PAKMI | First Pak Modaraba
+PCML | Punjab Cotton Mill
+PDGH | Prudential Discourt & Guarantee House Lt
+PGCL | Pakistan Gum & Chemicals Limited
+PGF | PICIC Growth Fund
+PGIC | Pakistan Guarantee Insurance Company Limited
+PIAA | Pakistan International Airlines Corp
+PIAB | Pakistan International Airlines Corporat
+PIF | PICIC Investment Fund
+PMI | First Prudential Modaraba
+PMPK | Philip Morris (Pakistan) Limited
+PNGRS | Pangrio Sugar Mills Limited
+PPVC NC | Pakistan PVC Limited
+PSMC | Pak Suzuki Motor Company Limited
+PUDF | Prudential Stocks Fund Limited
+QUSW | Quality Steel Works Limited
+RAVT | Ravi Textile Mills Limited
+RCML | Reliance Cotton Spinning Mills Limited
+REGAL NC | Regal Ceramics Limited
+SAPL | Sanofi-Aventis Pakistan Limited
+SCL | Shield Corporation Limited
+SDIL | Saleem Denim Industries Limited
+SDOT NC | Sadoon Textile Industries Limited
+SEPCO | Southern Electric Power Company Limited
+SERF | Service Fabrics Limited
+SFLL | SFL Limited
+SGFL | S.G.Fiber Limited
+SHEL | Shell Pakistan Limited
+SICL | Standard Insurance Company Limited
+SILK | Silkbank Limited
+SING | Singer Pakistan
+SJTM | Sajjad Textile Mills Limited
+SLSO | Saleem Sugar Mills Limited
+SLSOPP |
+SLSOPVI |
+SMBL | Summit Bank Limited
+SMBLCPSA | Summit Bank
+SMBLCPSB | Summit Bank B
+SMTM | Samin Textiles Limited
+SOYASUP | Agro Processors & Atmospheric Gases Ltd
+SPLC | Saudi Pak Leasing Company Limited
+SRSM | Sargodha Spinning Mills Limited
+STLR | Supernet Technologies Limited.(Right)
+SUCM | Sunshine Cotton Mills Limited
+SUHJ NC | Suhail Jute Mills Limited
+TCLTC | Treet Corporation (Ptc)
+TDIL | TPL Direct Insurance Limited
+THAS | Taha Spinning Mills Limited
+TREI | Transmission Engineering Industries Limited
+TRPOL | Tri-Star Polyester Limited
+TSML | Tandlianwala Sugar Mills Limited
+USMT NC | Usman Textile Mills Limited
+WASLR | Wasl Mobility Modaraba(Right)
+WHALE | Waves Home Appliances Limited
+WYETH | Wyeth Pakistan Limited
+ZHCM | Zahur Cotton Mills Limited

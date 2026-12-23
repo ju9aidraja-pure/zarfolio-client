@@ -1,0 +1,23 @@
+{
+  "appId": "com.zarfolio.app",
+  "appName": "Zarfolio",
+  "webDir": "www",
+  "server": {
+    "url": "https://zarfolio.web.app",
+    "cleartext": false,
+    "allowNavigation": [
+      "zarfolio.web.app",
+      "zarfolio.firebaseapp.com",
+      "zarfolio-27be2.web.app",
+      "zarfolio-27be2.firebaseapp.com",
+      "zarfolio-api-709385004981.europe-west1.run.app"
+    ]
+  },
+  "android": {
+    "backgroundColor": "#090c11"
+  },
+  "ios": {
+    "backgroundColor": "#090c11",
+    "contentInset": "never"
+  }
+}

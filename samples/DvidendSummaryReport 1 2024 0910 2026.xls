@@ -1,0 +1,408 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <Version>16.00</Version>
+ </DocumentProperties>
+ <OfficeDocumentSettings xmlns="urn:schemas-microsoft-com:office:office">
+  <AllowPNG/>
+ </OfficeDocumentSettings>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>8316</WindowHeight>
+  <WindowWidth>20160</WindowWidth>
+  <WindowTopX>32767</WindowTopX>
+  <WindowTopY>32767</WindowTopY>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Aptos Narrow" x:Family="Swiss" ss:Size="11"
+    ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s109">
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s110">
+   <NumberFormat ss:Format="Standard"/>
+  </Style>
+  <Style ss:ID="s112">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom"/>
+  </Style>
+  <Style ss:ID="s113">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom"/>
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s114">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Bottom"/>
+  </Style>
+  <Style ss:ID="s115">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Bottom"/>
+   <NumberFormat/>
+  </Style>
+  <Style ss:ID="s116">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom"/>
+   <NumberFormat ss:Format="0%"/>
+  </Style>
+  <Style ss:ID="s117">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom"/>
+   <NumberFormat ss:Format="Percent"/>
+  </Style>
+  <Style ss:ID="s118">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom"/>
+   <NumberFormat ss:Format="#,##0"/>
+  </Style>
+  <Style ss:ID="s119">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Bottom"/>
+   <NumberFormat ss:Format="Standard"/>
+  </Style>
+  <Style ss:ID="s121">
+   <Font ss:FontName="Aptos Narrow" x:Family="Swiss" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+  </Style>
+  <Style ss:ID="s122">
+   <Alignment ss:Horizontal="Right" ss:Vertical="Bottom"/>
+   <Font ss:FontName="Aptos Narrow" x:Family="Swiss" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+  </Style>
+  <Style ss:ID="s123">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom"/>
+   <Font ss:FontName="Aptos Narrow" x:Family="Swiss" ss:Size="11"
+    ss:Color="#000000" ss:Bold="1"/>
+  </Style>
+ </Styles>
+ <Names>
+  <NamedRange ss:Name="__bookmark_1" ss:RefersTo="=#REF!"/>
+  <NamedRange ss:Name="__bookmark_2" ss:RefersTo="=#REF!"/>
+ </Names>
+ <Worksheet ss:Name="Sheet3">
+  <Table ss:ExpandedColumnCount="11" ss:ExpandedRowCount="24" x:FullColumns="1"
+   x:FullRows="1" ss:DefaultRowHeight="14.4">
+   <Column ss:Width="67.8"/>
+   <Column ss:Width="68.399999999999991"/>
+   <Column ss:Width="94.8"/>
+   <Column ss:Width="276"/>
+   <Column ss:Width="64.8"/>
+   <Column ss:Width="79.2"/>
+   <Column ss:Width="73.8"/>
+   <Column ss:Width="54.599999999999994"/>
+   <Column ss:Width="40.200000000000003"/>
+   <Column ss:Width="43.8"/>
+   <Column ss:Width="63.599999999999994"/>
+   <Row>
+    <Cell ss:Index="2" ss:StyleID="s114"/>
+    <Cell ss:StyleID="s112"/>
+    <Cell ss:Index="5" ss:StyleID="s112"/>
+    <Cell ss:StyleID="s112"/>
+    <Cell ss:StyleID="s114"/>
+    <Cell><Data ss:Type="String">Deductions</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:Index="2" ss:StyleID="s114"/>
+    <Cell ss:StyleID="s112"/>
+    <Cell ss:Index="5" ss:StyleID="s112"/>
+    <Cell ss:StyleID="s112"/>
+    <Cell ss:StyleID="s114"/>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s121"><Data ss:Type="String">Payment Date</Data></Cell>
+    <Cell ss:StyleID="s122"><Data ss:Type="String">Financial Year</Data></Cell>
+    <Cell ss:StyleID="s123"><Data ss:Type="String">Dividend Issue Date</Data></Cell>
+    <Cell ss:StyleID="s121"><Data ss:Type="String">Sec. Symbol -  Sec. Name</Data></Cell>
+    <Cell ss:StyleID="s123"><Data ss:Type="String">Filer Status*</Data></Cell>
+    <Cell ss:StyleID="s123"><Data ss:Type="String">No. of Securities</Data></Cell>
+    <Cell ss:StyleID="s122"><Data ss:Type="String">Gross Dividend</Data></Cell>
+    <Cell ss:StyleID="s121"><Data ss:Type="String">Tax</Data></Cell>
+    <Cell ss:StyleID="s121"><Data ss:Type="String">JH's Tax</Data></Cell>
+    <Cell ss:StyleID="s121"><Data ss:Type="String">Zakat</Data></Cell>
+    <Cell ss:StyleID="s121"><Data ss:Type="String">Net Dividend</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s121"/>
+    <Cell ss:StyleID="s122"/>
+    <Cell ss:StyleID="s123"/>
+    <Cell ss:StyleID="s121"/>
+    <Cell ss:StyleID="s123"/>
+    <Cell ss:StyleID="s123"/>
+    <Cell ss:StyleID="s122"/>
+    <Cell ss:StyleID="s121"/>
+    <Cell ss:StyleID="s121"/>
+    <Cell ss:StyleID="s121"/>
+    <Cell ss:StyleID="s121"/>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">28/10/2024</Data></Cell>
+    <Cell ss:StyleID="s114"><Data ss:Type="String">2023-24</Data></Cell>
+    <Cell ss:StyleID="s112"><Data ss:Type="String">28/10/2024</Data></Cell>
+    <Cell><Data ss:Type="String">PRL - PAKISTAN REFINERY LIMITED</Data></Cell>
+    <Cell ss:StyleID="s112"><Data ss:Type="String">FILER</Data></Cell>
+    <Cell ss:StyleID="s113"><Data ss:Type="Number">200</Data></Cell>
+    <Cell ss:StyleID="s115"><Data ss:Type="Number">400</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">60</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">340</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">26/02/2025</Data></Cell>
+    <Cell ss:StyleID="s114"><Data ss:Type="String">2024-25</Data></Cell>
+    <Cell ss:StyleID="s112"><Data ss:Type="String">26/02/2025</Data></Cell>
+    <Cell><Data ss:Type="String">SPEL - SYNTHETIC PRODUCTS ENTERPRISES LIMITED</Data></Cell>
+    <Cell ss:StyleID="s112"><Data ss:Type="String">Non Filler</Data></Cell>
+    <Cell ss:StyleID="s113"><Data ss:Type="Number">200</Data></Cell>
+    <Cell ss:StyleID="s115"><Data ss:Type="Number">60</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">9</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">51</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">24/03/2025</Data></Cell>
+    <Cell ss:StyleID="s114"><Data ss:Type="String">2024-25</Data></Cell>
+    <Cell ss:StyleID="s112"><Data ss:Type="String">24/03/2025</Data></Cell>
+    <Cell><Data ss:Type="String">AIRLINK - AIR LINK COMMUNICATION LIMITED</Data></Cell>
+    <Cell ss:StyleID="s116"><Data ss:Type="Number">0.3</Data></Cell>
+    <Cell ss:StyleID="s113"><Data ss:Type="Number">110</Data></Cell>
+    <Cell ss:StyleID="s115"><Data ss:Type="Number">275</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">83</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">28</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">164</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">16/05/2025</Data></Cell>
+    <Cell ss:StyleID="s114"><Data ss:Type="String">2024-25</Data></Cell>
+    <Cell ss:StyleID="s112"><Data ss:Type="String">16/05/2025</Data></Cell>
+    <Cell><Data ss:Type="String">SPEL - SPEL LIMITED</Data></Cell>
+    <Cell ss:StyleID="s112"><Data ss:Type="String">Non Filler</Data></Cell>
+    <Cell ss:StyleID="s113"><Data ss:Type="Number">200</Data></Cell>
+    <Cell ss:StyleID="s115"><Data ss:Type="Number">60</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">9</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">25</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">26</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">16/05/2025</Data></Cell>
+    <Cell ss:StyleID="s114"><Data ss:Type="String">2024-25</Data></Cell>
+    <Cell ss:StyleID="s112"><Data ss:Type="String">16/05/2025</Data></Cell>
+    <Cell><Data ss:Type="String">GWLC - GHARIBWAL CEMENT LIMITED</Data></Cell>
+    <Cell ss:StyleID="s112"><Data ss:Type="String">Non Filer</Data></Cell>
+    <Cell ss:StyleID="s118"><Data ss:Type="Number">1000</Data></Cell>
+    <Cell ss:StyleID="s119"><Data ss:Type="Number">1000</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">300</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">250</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">450</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">07/10/2025</Data></Cell>
+    <Cell ss:StyleID="s114"><Data ss:Type="String">2024-25</Data></Cell>
+    <Cell ss:StyleID="s112"><Data ss:Type="String">07/10/2025</Data></Cell>
+    <Cell><Data ss:Type="String">SPEL - SPEL LIMITED</Data></Cell>
+    <Cell ss:StyleID="s112"><Data ss:Type="String">Non Filler</Data></Cell>
+    <Cell ss:StyleID="s113"><Data ss:Type="Number">200</Data></Cell>
+    <Cell ss:StyleID="s115"><Data ss:Type="Number">80</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">12</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">68</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">05/11/2025</Data></Cell>
+    <Cell ss:StyleID="s114"><Data ss:Type="String">2024-25</Data></Cell>
+    <Cell ss:StyleID="s112"><Data ss:Type="String">05/11/2025</Data></Cell>
+    <Cell><Data ss:Type="String">AIRLINK - AIR LINK COMMUNICATION LIMITED</Data></Cell>
+    <Cell ss:StyleID="s116"><Data ss:Type="Number">0.3</Data></Cell>
+    <Cell ss:StyleID="s113"><Data ss:Type="Number">532</Data></Cell>
+    <Cell ss:StyleID="s119"><Data ss:Type="Number">2394</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">718</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s110"><Data ss:Type="Number">1676</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">10/11/2025</Data></Cell>
+    <Cell ss:StyleID="s114"><Data ss:Type="String">2024-25</Data></Cell>
+    <Cell ss:StyleID="s112"><Data ss:Type="String">10/11/2025</Data></Cell>
+    <Cell><Data ss:Type="String">SYM - SYMMETRY GROUP LIMITED</Data></Cell>
+    <Cell ss:StyleID="s112"><Data ss:Type="String">Filer</Data></Cell>
+    <Cell ss:StyleID="s118"><Data ss:Type="Number">2780</Data></Cell>
+    <Cell ss:StyleID="s115"><Data ss:Type="Number">139</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">20.85</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">69.5</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">49</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">14/11/2025</Data></Cell>
+    <Cell ss:StyleID="s114"><Data ss:Type="String">2025-26</Data></Cell>
+    <Cell ss:StyleID="s112"><Data ss:Type="String">14/11/2025</Data></Cell>
+    <Cell><Data ss:Type="String">GWLC - GHARIBWAL CEMENT LIMITED</Data></Cell>
+    <Cell ss:StyleID="s112"><Data ss:Type="String">Non Filer</Data></Cell>
+    <Cell ss:StyleID="s118"><Data ss:Type="Number">1000</Data></Cell>
+    <Cell ss:StyleID="s115"><Data ss:Type="Number">500</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">150</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">350</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">17/11/2025</Data></Cell>
+    <Cell ss:StyleID="s114"><Data ss:Type="String">2025-26</Data></Cell>
+    <Cell ss:StyleID="s112"><Data ss:Type="String">17/11/2025</Data></Cell>
+    <Cell><Data ss:Type="String">AIRLINK - AIR LINK COMMUNICATION LIMITED</Data></Cell>
+    <Cell ss:StyleID="s116"><Data ss:Type="Number">0.3</Data></Cell>
+    <Cell ss:StyleID="s113"><Data ss:Type="Number">532</Data></Cell>
+    <Cell ss:StyleID="s119"><Data ss:Type="Number">1064</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">319</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">745</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">05/03/2026</Data></Cell>
+    <Cell ss:StyleID="s114"><Data ss:Type="String">2025-26</Data></Cell>
+    <Cell ss:StyleID="s112"><Data ss:Type="String">05/03/2026</Data></Cell>
+    <Cell><Data ss:Type="String">SPEL - SPEL LIMITED</Data></Cell>
+    <Cell ss:StyleID="s112"><Data ss:Type="String">Non Filler</Data></Cell>
+    <Cell ss:StyleID="s118"><Data ss:Type="Number">1685</Data></Cell>
+    <Cell ss:StyleID="s115"><Data ss:Type="Number">842.5</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">126</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">211</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">506</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">13/05/2026</Data></Cell>
+    <Cell ss:StyleID="s114"><Data ss:Type="String">2025-26</Data></Cell>
+    <Cell ss:StyleID="s112"><Data ss:Type="String">12/05/2026</Data></Cell>
+    <Cell><Data ss:Type="String">SAZEW - SAZGAR ENGINEERING WORKS LIMITED</Data></Cell>
+    <Cell ss:StyleID="s112"><Data ss:Type="String">Filer</Data></Cell>
+    <Cell ss:StyleID="s113"><Data ss:Type="Number">32</Data></Cell>
+    <Cell ss:StyleID="s115"><Data ss:Type="Number">640</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">96</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">8</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">536</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">07/07/2026</Data></Cell>
+    <Cell ss:StyleID="s114"><Data ss:Type="String">2025-26</Data></Cell>
+    <Cell ss:StyleID="s112"><Data ss:Type="String">07/07/2026</Data></Cell>
+    <Cell><Data ss:Type="String">MZNPETF - MEEZAN PAKISTAN EXCHANGE TRADED FUND</Data></Cell>
+    <Cell ss:StyleID="s117"><Data ss:Type="Number">0.30080000000000001</Data></Cell>
+    <Cell ss:StyleID="s118"><Data ss:Type="Number">6500</Data></Cell>
+    <Cell ss:StyleID="s119"><Data ss:Type="Number">22750</Data></Cell>
+    <Cell ss:StyleID="s110"><Data ss:Type="Number">6843</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s110"><Data ss:Type="Number">1625</Data></Cell>
+    <Cell ss:StyleID="s110"><Data ss:Type="Number">14282</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">08/07/2026</Data></Cell>
+    <Cell ss:StyleID="s114"><Data ss:Type="String">2025-26</Data></Cell>
+    <Cell ss:StyleID="s112"><Data ss:Type="String">08/07/2026</Data></Cell>
+    <Cell><Data ss:Type="String">MIIETF - MAHAANA ISLAMIC INDEX EXCHANGE TRADED FUND</Data></Cell>
+    <Cell ss:StyleID="s112"><Data ss:Type="String">FILER</Data></Cell>
+    <Cell ss:StyleID="s118"><Data ss:Type="Number">7500</Data></Cell>
+    <Cell ss:StyleID="s119"><Data ss:Type="Number">5625</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">844</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s110"><Data ss:Type="Number">4781</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">28/08/2026</Data></Cell>
+    <Cell ss:StyleID="s115"><Data ss:Type="Number">2026</Data></Cell>
+    <Cell ss:StyleID="s112"><Data ss:Type="String">28/08/2026</Data></Cell>
+    <Cell><Data ss:Type="String">FABL - FAYSAL BANK LIMITED</Data></Cell>
+    <Cell ss:StyleID="s116"><Data ss:Type="Number">0.3</Data></Cell>
+    <Cell ss:StyleID="s113"><Data ss:Type="Number">316</Data></Cell>
+    <Cell ss:StyleID="s115"><Data ss:Type="Number">474</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">142</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">332</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">22/09/2026</Data></Cell>
+    <Cell ss:StyleID="s114"><Data ss:Type="String">2025-26</Data></Cell>
+    <Cell ss:StyleID="s112"><Data ss:Type="String">21/09/2026</Data></Cell>
+    <Cell><Data ss:Type="String">IREIT - IMAGE REIT</Data></Cell>
+    <Cell ss:StyleID="s112"><Data ss:Type="String">Non-Resident</Data></Cell>
+    <Cell ss:StyleID="s118"><Data ss:Type="Number">13080</Data></Cell>
+    <Cell ss:StyleID="s119"><Data ss:Type="Number">1111.8</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">167</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">944.8</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">22/09/2026</Data></Cell>
+    <Cell ss:StyleID="s114"><Data ss:Type="String">2026-27</Data></Cell>
+    <Cell ss:StyleID="s112"><Data ss:Type="String">21/09/2026</Data></Cell>
+    <Cell><Data ss:Type="String">IREIT - IMAGE REIT</Data></Cell>
+    <Cell ss:StyleID="s112"><Data ss:Type="String">Non-Resident</Data></Cell>
+    <Cell ss:StyleID="s118"><Data ss:Type="Number">13080</Data></Cell>
+    <Cell ss:StyleID="s119"><Data ss:Type="Number">1896.6</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">284</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s110"><Data ss:Type="Number">1612.6</Data></Cell>
+   </Row>
+   <Row>
+    <Cell><Data ss:Type="String">25/09/2026</Data></Cell>
+    <Cell ss:StyleID="s114"><Data ss:Type="String">2025-26</Data></Cell>
+    <Cell ss:StyleID="s112"><Data ss:Type="String">25/09/2026</Data></Cell>
+    <Cell><Data ss:Type="String">MARI - MARI ENERGIES LIMITED</Data></Cell>
+    <Cell ss:StyleID="s112"><Data ss:Type="String">Filer</Data></Cell>
+    <Cell ss:StyleID="s113"><Data ss:Type="Number">139</Data></Cell>
+    <Cell ss:StyleID="s119"><Data ss:Type="Number">2599</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">389.9</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">0</Data></Cell>
+    <Cell ss:StyleID="s109"><Data ss:Type="Number">35</Data></Cell>
+    <Cell ss:StyleID="s110"><Data ss:Type="Number">2174</Data></Cell>
+   </Row>
+   <Row ss:Index="24">
+    <Cell ss:Index="5" ss:StyleID="s121"/>
+    <Cell ss:StyleID="s122"><Data ss:Type="String">Total</Data></Cell>
+    <Cell ss:StyleID="s121" ss:Formula="=SUM(R[-19]C:R[-2]C)"><Data
+      ss:Type="Number">41910.9</Data></Cell>
+    <Cell ss:StyleID="s121" ss:Formula="=SUM(R[-19]C:R[-2]C)"><Data
+      ss:Type="Number">10572.75</Data></Cell>
+    <Cell ss:StyleID="s121"/>
+    <Cell ss:StyleID="s121" ss:Formula="=SUM(R[-19]C:R[-2]C)"><Data
+      ss:Type="Number">2251.5</Data></Cell>
+    <Cell ss:StyleID="s121" ss:Formula="=SUM(R[-19]C:R[-2]C)"><Data
+      ss:Type="Number">29087.399999999998</Data></Cell>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Header x:Margin="0.3"/>
+    <Footer x:Margin="0.3"/>
+    <PageMargins x:Bottom="0.75" x:Left="0.7" x:Right="0.7" x:Top="0.75"/>
+   </PageSetup>
+   <Selected/>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>12</ActiveRow>
+     <ActiveCol>3</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+</Workbook>

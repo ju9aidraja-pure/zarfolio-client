@@ -1,0 +1,15 @@
+// Cash page summary cards: what you put in, what you took out, what is invested, and where the money went. Worked out from the same ledger the page lists
+// (ledgerOf: Deposit, Past deposit, Withdrawal, Buy, IPO, Sell, charges), so the cards always agree with the rows below them. Loaded after settings-pro.js.
+function cashCards(pf) {
+  const L = ledgerOf(pf), sum = (types, f) => L.filter(r => types.includes(r[0])).reduce((a, r) => a + f(r[3]), 0), cnt = types => L.filter(r => types.includes(r[0])).length;
+  const cl = pf.cashLog || [], wd = cl.filter(c => c.kind === 'WITHDRAW').reduce((a, c) => a + c.amount, 0), wn = cl.filter(c => c.kind === 'WITHDRAW').length, entered = cl.filter(c => c.kind === 'DEPOSIT' || c.kind === 'PAST').reduce((a, c) => a + c.amount, 0), dn = cl.filter(c => c.kind === 'DEPOSIT' || c.kind === 'PAST').length;
+  const dep = pf.deposits + wd, opening = dep - entered > 1; // Invested is what the portfolio already shows; deposited is invested plus what was taken out, so the three cards always add up
+  const buy = sum(['Buy', 'IPO'], v => -v), sell = sum(['Sell'], v => v), st = stats(pf), fees = st.fees + st.taxes, bn = cnt(['Buy', 'IPO']), sn = cnt(['Sell']), n = (k, w) => `${k} ${w}${k === 1 ? '' : 's'}`;
+  const dvl = (pf.dividends || []).filter(d => d.amount > 0), dv = dvl.reduce((a, d) => a + d.amount, 0), dcash = dvl.filter(d => !d.bank).reduce((a, d) => a + d.amount, 0), dvs = !dvl.length ? 'none recorded' : dcash > 0.5 ? fmt(dcash) + ' of it added to this cash' : 'paid to your bank, not this cash';
+  const card = (l, v, s, c = '', w = '') => `<div class="card rzk${w}"><small>${l}</small><b class="${c}">${fmt(v)}</b><i>${s}</i></div>`;
+  // Net invested minus what shares actually cost, plus what sales and dividends-added-to-cash actually brought in, minus
+  // fees — this should land exactly on the real cash balance. Shown openly (gap included) rather than silently assumed,
+  // so a real data gap (e.g. a reinvestment recorded as a purchase with no matching dividend credit) is visible, not hidden.
+  const recon = pf.deposits - buy + sell - fees + dcash, gap = pf.cash - recon, ties = Math.abs(gap) < 1;
+  return `<div class="pykpis cashkpis">${card('Cash available', pf.cash, 'ready to buy shares or withdraw')}${card('Deposited', dep, (dn ? n(dn, 'deposit') : 'money you put in') + (opening ? (dn ? ' + opening balance' : ' · opening balance') : ''), 'up')}${card('Withdrawn', wd, wn ? n(wn, 'withdrawal') + ' · money you took out' : 'money you took out')}${card('Invested', pf.deposits, 'deposited minus withdrawn')}${card('Spent on shares', buy, n(bn, 'purchase') + ' · incl. fees')}${card('Received from sales', sell, n(sn, 'sale') + ' · after fees')}${card('Fees &amp; taxes', fees, 'broker, CDC and capital gains tax', 'dn')}${card('Dividends received', dv, dvs)}${card('Reconciliation', recon, ties ? 'invested − spent + sales − fees + dividends added to cash: matches exactly' : `${fmt(Math.abs(gap))} ${gap > 0 ? 'unexplained — actual cash is higher than this accounts for' : 'over — this accounts for more than the actual cash balance'}`, ties ? 'up' : 'dn')}</div>`;
+}

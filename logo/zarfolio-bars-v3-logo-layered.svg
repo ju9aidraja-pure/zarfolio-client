@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <title>Zarfolio bars logo v3</title>
+  <g id="layer-background" inkscape:groupmode="layer" inkscape:label="Background (hidden, white)" style="display:none">
+    <rect width="1000" height="1000" fill="#fff"/>
+  </g>
+  <g id="layer-bars" inkscape:groupmode="layer" inkscape:label="Bars">
+    <path id="bar-1" d="M478 332V216A26 26 0 0 1 530 216V332Z" fill="#e0a21d"/>
+    <path id="bar-2" d="M582 332V150A26 26 0 0 1 634 150V332Z" fill="#e0a21d"/>
+    <path id="bar-3" d="M687 332V255A26 26 0 0 1 739 255V332Z" fill="#e0a21d"/>
+  </g>
+  <g id="layer-z" inkscape:groupmode="layer" inkscape:label="Z monogram">
+    <path id="z" d="M244 416H730L360 826H756" fill="none" stroke="#014a4f" stroke-width="100" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

@@ -1,0 +1,290 @@
+{
+ "app": "zarfolio",
+ "kind": "portfolio",
+ "version": 1,
+ "savedAt": "2026-10-20T21:42:21.990Z",
+ "portfolio": {
+  "id": "3abgr3ae",
+  "name": "UBL Funds",
+  "kind": "funds",
+  "cash": 0,
+  "deposits": 92095,
+  "trades": [
+   {
+    "id": "jcvgp4fw",
+    "sym": "AAIC",
+    "type": "BUY",
+    "qty": 9.87,
+    "price": 103.7045,
+    "fee": 0,
+    "date": "2024-08-01",
+    "own": true,
+    "opening": true
+   },
+   {
+    "id": "wxk8yrw4",
+    "sym": "AAIC",
+    "type": "BUY",
+    "qty": 96.05,
+    "price": 103.7045,
+    "fee": 0,
+    "date": "2024-08-23",
+    "own": true
+   },
+   {
+    "id": "x43cbwln",
+    "sym": "AAIC",
+    "type": "BUY",
+    "qty": 96.43,
+    "price": 103.7045,
+    "fee": 0,
+    "date": "2024-08-26",
+    "own": true
+   },
+   {
+    "id": "yet2e1o4",
+    "sym": "AAIC",
+    "type": "BUY",
+    "qty": 14.61,
+    "price": 102.4712,
+    "fee": 0,
+    "date": "2025-06-24",
+    "own": true,
+    "reinvest": true
+   },
+   {
+    "id": "zsxehpym",
+    "sym": "AAIC",
+    "type": "BUY",
+    "qty": 1.65,
+    "price": 101.2397,
+    "fee": 0,
+    "date": "2025-06-30",
+    "own": true,
+    "reinvest": true
+   },
+   {
+    "id": "3aj4r8vw",
+    "sym": "AAIC",
+    "type": "SELL",
+    "qty": 218.6,
+    "price": 101.3906,
+    "fee": 7,
+    "date": "2025-07-07",
+    "own": true
+   },
+   {
+    "id": "8tk9aeba",
+    "sym": "AAIC",
+    "type": "BUY",
+    "qty": 142.41,
+    "price": 105.3281,
+    "fee": 0,
+    "date": "2025-11-28",
+    "own": true
+   },
+   {
+    "id": "ny21zzju",
+    "sym": "AAIC",
+    "type": "SELL",
+    "qty": 142.41,
+    "price": 105.4438,
+    "fee": 2,
+    "date": "2025-12-02",
+    "own": true
+   },
+   {
+    "id": "wu5rc3vf",
+    "sym": "AAIC",
+    "type": "BUY",
+    "qty": 235.44,
+    "price": 106.6527,
+    "fee": 0,
+    "date": "2026-01-12",
+    "own": true
+   },
+   {
+    "id": "s02dp311",
+    "sym": "AAIC",
+    "type": "SELL",
+    "qty": 235.44,
+    "price": 106.7093,
+    "fee": 2,
+    "date": "2026-01-14",
+    "own": true
+   },
+   {
+    "id": "simqlb46",
+    "sym": "AAIC",
+    "type": "BUY",
+    "qty": 186.71,
+    "price": 107.1179,
+    "fee": 0,
+    "date": "2026-01-30",
+    "own": true
+   },
+   {
+    "id": "5en2o8se",
+    "sym": "AAIC",
+    "type": "SELL",
+    "qty": 186.71,
+    "price": 107.2005,
+    "fee": 2,
+    "date": "2026-02-02",
+    "own": true
+   },
+   {
+    "id": "o8ikwvmt",
+    "sym": "AAIC",
+    "type": "BUY",
+    "qty": 99.2,
+    "price": 110.888,
+    "fee": 0,
+    "date": "2026-06-19",
+    "own": true
+   },
+   {
+    "id": "ydoiomu4",
+    "sym": "AAIC",
+    "type": "BUY",
+    "qty": 9.5,
+    "price": 101.2397,
+    "fee": 0,
+    "date": "2026-06-22",
+    "own": true,
+    "reinvest": true
+   },
+   {
+    "id": "02r6ptyf",
+    "sym": "AAIC",
+    "type": "SELL",
+    "qty": 108.7,
+    "price": 101.2985,
+    "fee": 1,
+    "date": "2026-06-24",
+    "own": true
+   },
+   {
+    "id": "dv5h4syt",
+    "sym": "UBLAA",
+    "type": "BUY",
+    "qty": 80.25,
+    "price": 276.0871,
+    "fee": 0,
+    "date": "2025-07-07",
+    "own": true
+   },
+   {
+    "id": "ye1u061z",
+    "sym": "UBLAA",
+    "type": "BUY",
+    "qty": 44.77,
+    "price": 335.3846,
+    "fee": 0,
+    "date": "2025-12-02",
+    "own": true
+   },
+   {
+    "id": "2yariuqo",
+    "sym": "UBLAA",
+    "type": "BUY",
+    "qty": 70.58,
+    "price": 355.9406,
+    "fee": 0,
+    "date": "2026-01-14",
+    "own": true
+   },
+   {
+    "id": "obzyvf0z",
+    "sym": "UBLAA",
+    "type": "BUY",
+    "qty": 55.96,
+    "price": 357.611,
+    "fee": 0,
+    "date": "2026-02-02",
+    "own": true
+   },
+   {
+    "id": "v9rww25a",
+    "sym": "UBLAA",
+    "type": "BUY",
+    "qty": 29.31,
+    "price": 314.6887,
+    "fee": 0,
+    "date": "2026-06-18",
+    "own": true,
+    "reinvest": true
+   },
+   {
+    "id": "6zo5if61",
+    "sym": "UBLAA",
+    "type": "BUY",
+    "qty": 35,
+    "price": 314.6192,
+    "fee": 0,
+    "date": "2026-06-24",
+    "own": true
+   },
+   {
+    "id": "vq9es1ju",
+    "sym": "AAIE",
+    "type": "BUY",
+    "qty": 61.21,
+    "price": 162.7353,
+    "fee": 0,
+    "date": "2024-08-01",
+    "own": true,
+    "opening": true
+   },
+   {
+    "id": "r0alqwkm",
+    "sym": "AAIE",
+    "type": "SELL",
+    "qty": 61.21,
+    "price": 162.7353,
+    "fee": 0,
+    "date": "2024-08-23",
+    "own": true
+   }
+  ],
+  "dividends": [
+   {
+    "id": "cqago2xx",
+    "sym": "AAIC",
+    "amount": 1009,
+    "gross": 2018,
+    "tax": 1009,
+    "date": "2025-06-24",
+    "own": true
+   },
+   {
+    "id": "b8vepr6e",
+    "sym": "AAIC",
+    "amount": 148,
+    "gross": 296,
+    "tax": 148,
+    "date": "2025-06-30",
+    "own": true
+   },
+   {
+    "id": "3gl5y1n9",
+    "sym": "AAIC",
+    "amount": 5,
+    "gross": 10,
+    "tax": 5,
+    "date": "2026-06-22",
+    "own": true
+   },
+   {
+    "id": "9zasgiu3",
+    "sym": "UBLAA",
+    "amount": 1366,
+    "gross": 2205,
+    "tax": 838,
+    "date": "2026-06-18",
+    "own": true
+   }
+  ],
+  "fixed": {}
+ }
+}

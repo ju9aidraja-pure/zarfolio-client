@@ -1,0 +1,59 @@
+.studio .desk-summary{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,1fr);margin:0 0 20px;padding:0;gap:0;overflow:hidden;border:1px solid var(--line);border-radius:18px;background:var(--card);color:var(--tx);box-shadow:0 5px 18px #122b3a0a}
+.desk-summary *{box-sizing:border-box}
+.balance-pane,.exposure-pane{padding:clamp(20px,2vw,32px);min-width:0}
+.balance-pane{display:flex;flex-direction:column;color:#f3f6f5;background:radial-gradient(ellipse at 115% 0%,#27565c 0%,transparent 65%),#162e38}
+.account-line{display:flex;align-items:center;gap:9px;font-size:14px}.account-mark{display:grid;place-items:center;width:29px;height:29px;border-radius:8px;background:#ffffff12;color:#aaddca;font-size:21px}.account-line strong{font-weight:600}.currency-code{margin-left:auto;color:#b9d4cf;letter-spacing:.08em;font:600 11px/1.3 system-ui}
+.metric-tabs,.group-tabs{display:inline-flex;align-items:center;gap:2px;align-self:flex-start;padding:3px;border-radius:8px}
+.metric-tabs{margin:18px 0 10px;background:#091f27}
+.desk-summary :is(.metric-tabs,.group-tabs) button{appearance:none;border:0;box-shadow:none;font:600 12px/1.3 "Segoe UI",sans-serif;padding:6px 10px;border-radius:6px!important;transition:background .16s,color .16s;cursor:pointer}
+.desk-summary .metric-tabs button{background:transparent;color:#bdcece}
+.desk-summary .metric-tabs button:hover{color:white}
+.desk-summary .metric-tabs button[aria-pressed=true]{color:#fbffff;background:#35555d}
+.metric-readout{min-width:0}.metric-number,.metric-note{display:block}.metric-number{font:560 clamp(30px,3.7vw,61px)/1.14 "Segoe UI",sans-serif;letter-spacing:-.055em;overflow-wrap:anywhere}.metric-note{font-size:12px;color:#bfd4d5;margin-top:4px}
+.balance-footer{display:flex;gap:30px;padding-top:14px;margin-top:auto;border-top:1px solid #ffffff26}.metric-readout{padding-bottom:18px}.balance-footer small,.balance-footer b{display:block}.balance-footer small{color:#bfd4d5;font-size:12px}.balance-footer b{font-size:clamp(14px,1.3vw,20px);font-weight:600;letter-spacing:-.025em;margin-top:2px}
+.exposure-pane{display:flex;flex-direction:column}.exposure-pane header,.allocation-detail{display:flex;align-items:center;justify-content:space-between;gap:10px}
+html .studio .exposure-pane h2{font:650 20px/1.15 "Segoe UI",sans-serif;letter-spacing:-.035em;margin:0;color:var(--tx)}
+.group-tabs{background:var(--bg);border:1px solid var(--line)}.desk-summary .group-tabs button{background:transparent;color:var(--mut)}.desk-summary .group-tabs button[aria-pressed=true]{background:var(--card);color:var(--tx);box-shadow:0 1px 4px #102e3923}
+.allocation-body{display:grid;grid-template-columns:minmax(86px,.65fr) minmax(0,1.4fr);align-items:center;gap:clamp(8px,1.5vw,24px);flex:1;margin:14px 0}
+.exposure-dial{position:relative;width:100%;max-width:156px;justify-self:center}.exposure-dial svg{display:block;width:100%;overflow:visible}.exposure-dial circle{fill:none;stroke-width:11;transition:opacity .22s,stroke-width .22s}.exposure-dial .dial-track{stroke:var(--line)}.exposure-dial circle.muted{opacity:.22;stroke-width:8}.dial-text{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none}.dial-text b{font-size:clamp(18px,2vw,30px);line-height:1.1;letter-spacing:-.055em}.dial-text small{font-size:11px;color:var(--mut)}
+.desk-summary .allocation-list button{display:grid;grid-template-columns:8px 1fr auto;gap:8px;align-items:center;width:100%;padding:5px 6px;border:1px solid transparent;border-radius:6px!important;text-align:left;line-height:1.2;font-size:12px;font-weight:500;color:var(--tx);background:transparent;box-shadow:none;cursor:pointer}
+.allocation-list button i{height:8px;width:8px;border-radius:3px}.allocation-list button b{font-weight:650}.desk-summary .allocation-list button:hover,.desk-summary .allocation-list button[aria-pressed=true]{background:var(--bg);border-color:var(--line)}
+.allocation-detail{border-top:1px solid var(--line);padding-top:12px;font-size:12px;color:var(--mut)}.allocation-detail strong{color:var(--tx)}html.priv .money-private{filter:blur(7px);user-select:none}
+@media(max-width:850px){.studio .desk-summary{grid-template-columns:1fr}.allocation-body{grid-template-columns:minmax(86px,.6fr) minmax(0,1.4fr)}.balance-pane,.exposure-pane{padding:20px}.exposure-dial{max-width:124px}.balance-footer{gap:25px}.metric-number{font-size:clamp(30px,7vw,44px)}}
+@media(prefers-reduced-motion:no-preference){.desk-summary{animation:summary-appear .32s ease-out both}@keyframes summary-appear{from{opacity:.7;transform:translateY(4px)}to{opacity:1;transform:none}}}
+@media(prefers-reduced-motion:reduce){.desk-summary *{transition:none!important;animation:none!important}}
+
+/* Performance report: the account and chart share one surface. */
+html[data-theme=light] body{--bg:#f3f4f0;--tx:#192c28;--mut:#596963;--line:#d6ddd6;--card:#fff}
+.studio-heading{margin:10px 0 18px}.studio-heading h1{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:clamp(30px,3vw,47px);letter-spacing:-.045em}
+.studio .desk-summary{grid-template-columns:minmax(0,1.6fr) minmax(260px,1fr);align-items:start;gap:16px;overflow:visible;border:0;border-radius:0;box-shadow:none;background:none}
+.report-primary,.report-secondary{min-width:0}
+.report-primary,.report-secondary .exposure-pane,.report-secondary .studio-list{border:1px solid var(--line);border-radius:16px;background:var(--card);box-shadow:0 4px 12px #142d2208}
+.report-primary{overflow:hidden}.report-secondary{display:grid;gap:14px}
+.report-primary .balance-pane{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(112deg,#102f29,#1c473d);padding:20px clamp(18px,2.2vw,34px) 16px}
+.balance-pane:after{content:"";position:absolute;pointer-events:none;z-index:-1;width:60%;height:160%;top:-40%;right:-18%;transform:rotate(-25deg);background:repeating-linear-gradient(90deg,transparent 0 19px,#d9edd211 19px 20px)}
+.report-primary .account-mark{background:#d1dfaa;color:#173c32}
+.report-primary .account-line strong{font-size:15px}
+.report-primary .metric-tabs{margin:13px 0 9px;background:#0a2720}
+.report-primary .metric-tabs button[aria-pressed=true]{background:#dce6c6;color:#19392c}
+.report-primary .metric-number{font-size:clamp(34px,3.5vw,56px);letter-spacing:-.06em;font-variant-numeric:tabular-nums}
+.report-primary .metric-note{color:#c2d6cb}.report-primary .balance-footer{padding-top:12px;gap:clamp(24px,5vw,76px)}
+.report-chart .card.pfperf{margin:0!important;border:0;box-shadow:none;border-radius:0;background:var(--card);padding:18px clamp(14px,1.65vw,26px)}
+.report-chart .pphead{row-gap:8px;flex-wrap:wrap}.report-chart .pptot{font-size:19px}.report-chart .pplegend{flex-wrap:wrap}
+.report-secondary .exposure-pane,.report-secondary .studio-list{padding:18px;margin:0}
+.report-secondary .allocation-body{grid-template-columns:1fr;margin:6px 0 8px;gap:7px}.report-secondary .exposure-dial{max-width:128px}
+.report-secondary .dial-text small{max-width:68%;text-align:center;font-size:10px;line-height:1.12}
+.report-secondary .allocation-list button{padding:6px 8px}.report-secondary .exposure-dial circle.muted{opacity:.5}
+.report-secondary .studio-list header{gap:0;margin-bottom:6px}.report-secondary .studio-holding{padding:7px 0}
+.day-drivers:not([hidden]){display:grid;gap:5px;padding-bottom:12px}.day-drivers small{color:#d3e3d9}.day-drivers>div{display:flex;gap:5px;flex-wrap:wrap}.day-drivers a{padding:4px 8px;color:white;background:#ffffff14;border:1px solid #ffffff24;border-radius:5px;font-size:11px}.day-drivers a span{margin-left:5px}
+.map-card{margin-top:16px}.map-card h2{margin:0}.map-card p{color:var(--mut)}.map-frame{height:clamp(280px,38vw,460px)}.map-split,.map-split>div{width:100%;height:100%;min-height:0;min-width:0;display:flex}.map-tile{color:white;width:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;border:2px solid var(--card);border-radius:6px;overflow:hidden}.map-tile strong{font-size:clamp(12px,2vw,27px)}.map-tile span{font-size:13px}.map-tile.rise{background:#286d57}.map-tile.fall{background:#9d5049}.map-tile.flat{background:#596861}.map-tile:hover{filter:brightness(1.1)}
+@media(min-width:1400px){.report-secondary .allocation-body{grid-template-columns:1fr 1.45fr;gap:8px;margin:18px 0}.report-secondary .exposure-dial{max-width:150px}}
+@media(max-width:860px){.studio .desk-summary{grid-template-columns:1fr}.report-secondary .allocation-body{grid-template-columns:minmax(90px,.7fr) minmax(0,1.3fr);gap:12px}.report-chart .pphead{display:flex}.report-primary .metric-number{font-size:clamp(31px,6.7vw,44px)}}
+
+.report-secondary{grid-template-columns:minmax(0,1fr)}.report-secondary>*{min-width:0}.report-secondary .allocation-list,.report-secondary .allocation-list button span{min-width:0}.report-secondary .studio-list .studio-symbol{flex:1}.report-secondary .studio-symbol strong,.report-secondary .studio-symbol small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#pfPerf .pphead{align-items:center;gap:8px;flex-wrap:wrap}#pfPerf .ppt{margin-right:auto}#pfPerf .ppt b{font:650 19px/1.2 "Segoe UI",sans-serif;color:var(--tx)}#pfPerf .ppt .pptot{font:400 12px/1.45 "Segoe UI",sans-serif;color:var(--mut)}
+.period-report:empty{display:none}.period-report p{font:600 12px/1.4 system-ui;color:var(--mut);margin:14px 0 6px}
+.period-values{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);border-block:1px solid var(--line);padding:10px 0;gap:6px}.period-values>div+div{border-left:1px solid var(--line);padding-left:10px}.period-values small,.period-values strong{display:block}.period-values small{font-size:11px;color:var(--mut)}.period-values strong{font-size:clamp(12px,1.15vw,17px);line-height:1.4;letter-spacing:-.035em}
+.compare-modes{display:flex;flex-wrap:wrap;gap:5px;margin:12px 0 2px}.compare-modes button{padding:5px 9px;color:var(--mut);background:transparent;border:1px solid var(--line);border-radius:6px;font-size:12px}.compare-modes button[aria-pressed=true]{background:var(--tx);color:var(--card);border-color:var(--tx)}
+#perfBox .grid{stroke-dasharray:3 4;opacity:.68}#perfBox path[fill=none]{stroke-width:2.3}
+@media(max-width:560px){.period-values strong{font-size:12px}.period-values>div+div{padding-left:6px}#pfPerf .pphead{justify-content:flex-start}}

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <title>Zarfolio app icon</title>
+  <g id="layer-background" inkscape:groupmode="layer" inkscape:label="Background">
+    <rect width="1000" height="1000" fill="#014a4f"/>
+  </g>
+  <g id="layer-ghost" inkscape:groupmode="layer" inkscape:label="Ghost petals (full length, faint)">
+    <path id="ghost-1" d="M504.05 306.63L507.75 130.08A370 370 0 0 1 849.42 378.32L682.65 436.39A193.41 193.41 0 0 0 504.05 306.63Z" fill="#f2bd4a" fill-opacity="0.16"/>
+    <path id="ghost-2" d="M685.15 444.1L854.21 393.06A370 370 0 0 1 621.68 849.42L563.61 682.65A193.41 193.41 0 0 0 685.15 444.1Z" fill="#ffffff" fill-opacity="0.16"/>
+    <path id="ghost-3" d="M555.9 685.15L606.94 854.21A370 370 0 0 1 205.28 723.7L345.94 616.93A193.41 193.41 0 0 0 555.9 685.15Z" fill="#f2bd4a" fill-opacity="0.16"/>
+    <path id="ghost-4" d="M341.18 610.38L196.17 711.16A370 370 0 0 1 196.17 288.84L341.18 389.62A193.41 193.41 0 0 0 341.18 610.38Z" fill="#ffffff" fill-opacity="0.16"/>
+    <path id="ghost-5" d="M345.94 383.07L205.28 276.3A370 370 0 0 1 276.3 205.28L383.07 345.94A193.41 193.41 0 0 0 345.94 383.07Z" fill="#ffffff" fill-opacity="0.16"/>
+    <path id="ghost-6" d="M389.62 341.18L288.84 196.17A370 370 0 0 1 378.32 150.58L436.39 317.35A193.41 193.41 0 0 0 389.62 341.18Z" fill="#ffffff" fill-opacity="0.16"/>
+    <path id="ghost-7" d="M444.1 314.85L393.06 145.79A370 370 0 0 1 492.25 130.08L495.95 306.63A193.41 193.41 0 0 0 444.1 314.85Z" fill="#ffffff" fill-opacity="0.16"/>
+  </g>
+  <g id="layer-petals" inkscape:groupmode="layer" inkscape:label="Petals">
+    <path id="petal-risk" d="M685.15 444.1L844.06 396.12A359.4 359.4 0 0 1 618.2 839.41L563.61 682.65A193.41 193.41 0 0 0 685.15 444.1Z" fill="#ffffff"/>
+    <path id="petal-holdings-quality" d="M341.18 610.38L204.88 705.12A359.4 359.4 0 0 1 204.88 294.88L341.18 389.62A193.41 193.41 0 0 0 341.18 610.38Z" fill="#ffffff"/>
+    <path id="petal-income" d="M345.94 383.07L216.54 284.84A355.87 355.87 0 0 1 284.84 216.54L383.07 345.94A193.41 193.41 0 0 0 345.94 383.07Z" fill="#ffffff"/>
+    <path id="petal-liquidity" d="M389.62 341.18L290.85 199.07A366.47 366.47 0 0 1 379.48 153.92L436.39 317.35A193.41 193.41 0 0 0 389.62 341.18Z" fill="#ffffff"/>
+    <path id="petal-cash-buffer" d="M444.1 314.85L396.12 155.94A359.4 359.4 0 0 1 492.47 140.67L495.95 306.63A193.41 193.41 0 0 0 444.1 314.85Z" fill="#ffffff"/>
+  </g>
+  <g id="layer-accent" inkscape:groupmode="layer" inkscape:label="Accent petals (amber)">
+    <path id="petal-diversification" d="M504.05 306.63L506.45 191.87A308.19 308.19 0 0 1 791.05 398.65L682.65 436.39A193.41 193.41 0 0 0 504.05 306.63Z" fill="#f2bd4a"/>
+    <path id="petal-performance" d="M555.9 685.15L589.59 796.73A309.96 309.96 0 0 1 253.11 687.4L345.94 616.93A193.41 193.41 0 0 0 555.9 685.15Z" fill="#f2bd4a"/>
+  </g>
+  <g id="layer-z" inkscape:groupmode="layer" inkscape:label="Z monogram">
+    <path id="z" d="M317 347H706L410 675H727" transform="translate(500 500) scale(0.48504) translate(-522 -511)" fill="none" stroke="#ffffff" stroke-width="80" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

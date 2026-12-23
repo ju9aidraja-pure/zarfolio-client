@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<meta name="theme-color" content="#090c11">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icons/icon-180.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Zarfolio">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
+<title>Zarfolio — Portfolio Tracker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="mobile.css">
+<link rel="stylesheet" href="mobile-stock.css">
+<link rel="stylesheet" href="mobile-misc.css">
+<link rel="stylesheet" href="auth.css"><link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="summary.css">
+<script src="firebase-config.js"></script>
+<script>if (window.ZARFOLIO_FIREBASE && window.ZARFOLIO_FIREBASE.apiKey) document.documentElement.classList.add('locked');</script>
+</head>
+<body>
+<div class="stick">
+<header class="topbar">
+  <a class="brand" href="#/home"><svg viewBox="180 110 640 780" width="18" height="22" aria-hidden="true"><path d="M478 332V216A26 26 0 0 1 530 216V332ZM582 332V150A26 26 0 0 1 634 150V332ZM687 332V255A26 26 0 0 1 739 255V332Z" fill="#e0a21d"/><path d="M244 416H730L360 826H756" fill="none" stroke="currentColor" stroke-width="100" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Zarfolio</span></a><span id="topPf" class="toppf" hidden></span>
+  <nav class="side" aria-label="Main">
+    <a href="#/home" data-nav="home" title="Dashboard"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>Dashboard</span></a>
+    <a href="#/portfolio" data-nav="portfolio" title="Portfolio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/><path d="M3 13h18"/></svg><span>Portfolio</span></a>
+    <a href="#/market" data-nav="market" title="Market"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-9"/><path d="M15 6h6v6"/></svg><span>Market</span></a>
+    <a href="#/watchlist" data-nav="watchlist" title="Watchlist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.8 6.8 19.6l1-5.8L3.5 9.7l5.9-.9z"/></svg><span>Watchlist</span></a>
+    <a href="#/settings" data-nav="settings" title="Settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg><span>Settings</span></a>
+  </nav>
+  <div class="tools">
+    <datalist id="symList"></datalist>
+    <div class="index kx"><span id="liveTag" class="lv closed"><i class="lvdot"></i>Connecting…</span><span id="indexTicker" class="kx-t"></span><div id="kxPanel" class="kxpanel" hidden></div></div><div class="pfsel" id="pfSelTop"></div>
+    <span id="mPfIdx" class="mpf-idx" hidden></span>
+    <button id="privTop" class="ghost iconbtn" type="button" aria-pressed="false" title="Hide amounts" aria-label="Hide personal amounts"></button>
+    <button id="notifTop" class="ghost iconbtn" type="button" title="Notifications" aria-label="Notifications"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2 7 2 8H4c0-1 2-2 2-8z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></button>
+    <button id="themeTop" class="ghost iconbtn" title="Change theme" aria-label="Change theme">◐</button>
+  </div>
+</header>
+</div>
+<div id="tickerbar" class="tickerbar" aria-label="Market pulse"></div>
+
+<main id="view"></main>
+
+<nav class="tabbar" aria-label="Main">
+  <a href="#/home" data-nav="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>Home</span></a>
+  <a href="#/portfolio" data-nav="portfolio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/></svg><span>Portfolio</span></a>
+  <a href="#/market" data-nav="market"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-9"/><path d="M15 6h6v6"/></svg><span>Market</span></a>
+  <a href="#/watchlist" data-nav="watchlist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.8 6.8 19.6l1-5.8L3.5 9.7l5.9-.9z"/></svg><span>Watchlist</span></a>
+  <a href="#/settings" data-nav="settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg><span>Settings</span></a>
+</nav>
+
+<div id="modal" class="modal hidden"><div class="sheet" id="sheet"></div></div>
+<script src="data.js"></script>
+<script src="chartgaps.js"></script>
+<script src="confirmui.js"></script>
+<script src="scorelib.js"></script>
+<script src="health.js"></script>
+<script src="cashbook.js"></script>
+<script src="importer.js"></script>
+<script src="xlsximport.js"></script>
+<script src="tradeui.js"></script>
+<script src="metal-ui.js"></script>
+<script src="fund-catalog.js"></script>
+<script src="fund-ui.js"></script>
+<script src="fund-analytics.js"></script>
+<script src="market-funds.js"></script>
+<script src="watchlist.js"></script>
+<script src="ahlparse.js"></script>
+<script src="brokerui.js"></script>
+<script src="etfui.js"></script>
+<script src="stocktabs.js"></script>
+<script src="cagr.js"></script>
+<script src="sip.js"></script>
+<script src="xrate.js"></script>
+<script src="brokers.js"></script>
+<script src="alerts.js"></script>
+<script src="perfchart.js"></script>
+<script src="zakat.js"></script>
+<script src="alloc.js"></script>
+<script src="pfpages.js"></script>
+<script src="rebalance.js"></script>
+<script src="otherassets.js"></script>
+<script src="anmotion.js"></script>
+<script src="divdonut.js"></script>
+<script src="metalpro.js"></script>
+<script src="mobile.js"></script>
+<script src="mobile-pf.js"></script>
+<script src="mobile-stock.js"></script>
+<script src="mobile-misc.js"></script>
+<script src="summary.js"></script><script src="studio.js"></script><script src="app.js"></script>
+<script src="notif.js"></script>
+<script src="deductions.js"></script>
+<script src="realized.js"></script>
+<script src="payouts.js"></script>
+<script src="reinvest.js"></script>
+<script src="income.js"></script>
+<script src="settings-pro.js"></script>
+<script src="cashcards.js"></script>
+<script src="cloud.js"></script>
+
+</body>
+</html>
+
+

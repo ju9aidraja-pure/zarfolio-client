@@ -1,0 +1,16 @@
+{
+  "name": "zarfolio-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Android and iOS shell for Zarfolio (Capacitor). Loads the hosted site so updates reach the app without a new build.",
+  "scripts": {
+    "sync": "cap sync",
+    "android": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.5.2",
+    "@capacitor/cli": "^8.5.2",
+    "@capacitor/core": "^8.5.2",
+    "@capacitor/ios": "^8.5.2"
+  }
+}
